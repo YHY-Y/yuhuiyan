@@ -1,0 +1,11 @@
+{
+  "name": "yuhuiyan-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Self-hosted static portfolio, with no third-party runtime dependencies",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "preview": "node scripts/preview.mjs"
+  },
+  "engines": { "node": ">=20" }
+}

@@ -1,0 +1,80 @@
+[
+  {
+    "id": "research",
+    "title": "가상환경 객체 탐지 연구",
+    "category": "AI 연구",
+    "filter": "research",
+    "theme": "olive",
+    "image": "images/projects/research.webp",
+    "description": "데이터 보강과 YOLO 모델 재학습으로, 놓치던 장면을 다시 발견합니다.",
+    "tags": "YOLO · Python · 데이터 분석",
+    "metric": "11,776장 학습 데이터 · mAP +4.22%p",
+    "detail": "쓰러진 사람을 놓치거나 다른 객체로 인식하는 문제를 해결하기 위해 학습 데이터를 추가하고 모델을 재학습·비교했습니다. 객체 탐지 모델로 1차 라벨링을 수행하고, Python으로 데이터 정리·변환·성능 평가를 자동화했습니다. 최종 검수는 직접 수행했습니다. YOLOv10n mAP@0.5는 51.85%에서 56.07%로 개선되었습니다.",
+    "url": null
+  },
+  {
+    "id": "dream-lotto",
+    "title": "꿈결, Dream Lotto",
+    "category": "웹 개발",
+    "filter": "web",
+    "theme": "teal",
+    "image": "images/projects/dream-lotto.webp",
+    "description": "꿈을 이야기하면 AI가 해몽하고, 여섯 개의 로또 번호를 추천하는 웹서비스.",
+    "tags": "Codex · GitHub · Vercel",
+    "metric": "Gemini API · 동행복권 API",
+    "detail": "Gemini AI 해몽과 로또 번호 추천을 하나의 경험으로 연결했습니다. Google Analytics와 Microsoft Clarity로 사용자 데이터를 분석하고, Google·Naver 검색 최적화 및 Google AdSense를 적용했습니다. 번호 추천은 재미를 위한 기능입니다.",
+    "url": "https://dreamlotto.site/"
+  },
+  {
+    "id": "cardbox",
+    "title": "CardBox",
+    "category": "앱 개발",
+    "filter": "app",
+    "theme": "aqua",
+    "image": "images/projects/cardbox.webp",
+    "description": "흩어진 생각을 한 장씩. 제텔카스텐에서 영감을 받은 카드형 메모 앱.",
+    "tags": "Codex · VS Code · Expo Go",
+    "metric": "카드형 메모 · 폴더 · 검색 · 즐겨찾기",
+    "detail": "카드형 메모 작성·수정, 폴더별 분류 및 색상 설정, 키워드 검색, 즐겨찾기를 구현했습니다. 기능과 UI 기획부터 AI 코딩, GitHub 관리, Expo Go 모바일 테스트, 원스토어 업로드까지 진행했습니다. Google Play와 App Store 출시는 향후 계획입니다.",
+    "url": null
+  },
+  {
+    "id": "brain-structure",
+    "title": "Brain Structure",
+    "category": "웹 개발",
+    "filter": "web",
+    "theme": "cream",
+    "image": "images/projects/brain-structure.webp",
+    "description": "오늘의 생각을 키워드로 기록하고, 나만의 뇌구조 그림으로 남깁니다.",
+    "tags": "Codex · GitHub · Vercel",
+    "metric": "키워드 일기 · 시각화 · 저장",
+    "detail": "긴 글 대신 오늘의 생각을 키워드로 기록하는 일기입니다. 키워드별 비중을 뇌 그림으로 표현하고 저장할 수 있도록 구현했습니다. 아이디어에서 실제 이용 가능한 웹서비스까지 개발·배포했습니다.",
+    "url": "https://brainstructure.vercel.app/"
+  },
+  {
+    "id": "ai-shorts",
+    "title": "AI로 만드는 작은 이야기",
+    "category": "콘텐츠",
+    "filter": "content",
+    "theme": "slate",
+    "image": "images/projects/ai-shorts.webp",
+    "description": "영상 분석부터 이미지와 영상 생성까지. 유튜브 쇼츠 채널 @nyangstudio-7.",
+    "tags": "Gemini · ChatGPT · Deevid",
+    "metric": "업로드 10편 · 단일 영상 최고 약 6,800회",
+    "detail": "Gemini로 참고 영상을 분석해 생성 프롬프트를 작성하고, ChatGPT로 대표 이미지를 제작했습니다. Deevid에서 이미지와 프롬프트를 활용해 영상을 생성하며 쇼츠 채널을 운영했습니다. 수치는 제공된 포트폴리오 기준입니다.",
+    "url": "https://www.youtube.com/@nyangstudio-7"
+  },
+  {
+    "id": "bilibili",
+    "title": "Bilibili 게임 영상 채널",
+    "category": "콘텐츠",
+    "filter": "content",
+    "theme": "dark",
+    "image": "images/projects/bilibili.svg",
+    "description": "Bilibili에서 게임 플레이 영상을 중심으로 콘텐츠를 제작하고 업로드하고 있습니다.",
+    "tags": "Bilibili · Gaming",
+    "metric": "게임 플레이 영상 중심의 콘텐츠",
+    "detail": "Bilibili에서 게임 플레이 영상을 중심으로 콘텐츠를 제작하고 업로드하고 있습니다.",
+    "url": "https://space.bilibili.com/39106360"
+  }
+]

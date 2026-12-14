@@ -1,0 +1,517 @@
+{
+  "Projects": {
+    "ko": "프로젝트",
+    "en": "Projects",
+    "zh": "项目"
+  },
+  "About": {
+    "ko": "소개",
+    "en": "About",
+    "zh": "关于我"
+  },
+  "Contact ↗": {
+    "ko": "연락 ↗",
+    "en": "Contact ↗",
+    "zh": "联系 ↗"
+  },
+  "RESEARCHER & AI BUILDER": {
+    "ko": "연구자 · AI 빌더",
+    "en": "RESEARCHER & AI BUILDER",
+    "zh": "研究者 · AI 创作者"
+  },
+  "생각을 탐구하고,": {
+    "ko": "생각을 탐구하고,",
+    "en": "Exploring ideas,",
+    "zh": "探索想法，"
+  },
+  "AI로": {
+    "ko": "AI로",
+    "en": "building",
+    "zh": "用 AI"
+  },
+  "현실을 만듭니다": {
+    "ko": "현실을 만듭니다",
+    "en": "with AI",
+    "zh": "将想法变为现实"
+  },
+  "안녕하세요, 유혜연입니다.": {
+    "ko": "안녕하세요, 유혜연입니다.",
+    "en": "Hello, I’m Yu Huiyan.",
+    "zh": "你好，我是 YU HUIYAN。"
+  },
+  "연구에서 얻은 통찰을 콘텐츠, 웹, 앱으로 연결합니다.": {
+    "ko": "연구에서 얻은 통찰을 콘텐츠, 웹, 앱으로 연결합니다.",
+    "en": "I turn research insights into content, websites, and apps.",
+    "zh": "我将研究中的洞察应用于内容、网站与应用开发。"
+  },
+  "새로운 도구를 배우고, 직접 만들며 가능성을 넓혀갑니다.": {
+    "ko": "새로운 도구를 배우고, 직접 만들며 가능성을 넓혀갑니다.",
+    "en": "I explore new tools and possibilities by building things myself.",
+    "zh": "通过学习新工具与亲手实践，不断拓展可能性。"
+  },
+  "프로젝트 둘러보기": {
+    "ko": "프로젝트 둘러보기",
+    "en": "Explore my projects",
+    "zh": "浏览项目"
+  },
+  "RESEARCH · CONTENT · WEB · APP": {
+    "ko": "연구 · 콘텐츠 · 웹 · 앱",
+    "en": "RESEARCH · CONTENT · WEB · APP",
+    "zh": "研究 · 内容 · 网站 · 应用"
+  },
+  "SCROLL TO EXPLORE ↓": {
+    "ko": "스크롤하여 둘러보기 ↓",
+    "en": "SCROLL TO EXPLORE ↓",
+    "zh": "向下探索 ↓"
+  },
+  "01 / SELECTED WORK": {
+    "ko": "01 / 주요 프로젝트",
+    "en": "01 / SELECTED WORK",
+    "zh": "01 / 精选项目"
+  },
+  "아이디어가 결과물이 되기까지": {
+    "ko": "아이디어가 결과물이 되기까지",
+    "en": "From ideas to things that work",
+    "zh": "从想法到成果"
+  },
+  "다섯 가지 프로젝트, 다양한 가능성": {
+    "ko": "다섯 가지 프로젝트, 다양한 가능성",
+    "en": "Five projects. Different possibilities.",
+    "zh": "五个项目，多种可能。"
+  },
+  "전체": {
+    "ko": "전체",
+    "en": "All",
+    "zh": "全部"
+  },
+  "AI 연구": {
+    "ko": "AI 연구",
+    "en": "AI research",
+    "zh": "AI 研究"
+  },
+  "웹 개발": {
+    "ko": "웹 개발",
+    "en": "Web",
+    "zh": "网站开发"
+  },
+  "콘텐츠": {
+    "ko": "콘텐츠",
+    "en": "Content",
+    "zh": "内容创作"
+  },
+  "앱 개발": {
+    "ko": "앱 개발",
+    "en": "Apps",
+    "zh": "应用开发"
+  },
+  "프로젝트 살펴보기 ↗": {
+    "ko": "프로젝트 살펴보기 ↗",
+    "en": "Explore project ↗",
+    "zh": "查看项目 ↗"
+  },
+  "게임 속 쓰러진 사람을 놓치지 않는 AI": {
+    "ko": "게임 속 쓰러진 사람을 놓치지 않는 AI",
+    "en": "AI that detects fallen people in games",
+    "zh": "识别游戏中倒地人物的 AI"
+  },
+  "데이터 보강과 YOLO 모델 재학습으로, 놓치던 장면을 다시 발견합니다.": {
+    "ko": "데이터 보강과 YOLO 모델 재학습으로, 놓치던 장면을 다시 발견합니다.",
+    "en": "Improving missed detections through data augmentation and YOLO retraining.",
+    "zh": "通过数据增强和 YOLO 模型再训练，改善漏检问题。"
+  },
+  "11,776장 학습 데이터 · mAP +4.22%p": {
+    "ko": "11,776장 학습 데이터 · mAP +4.22%p",
+    "en": "11,776 training images · mAP +4.22 pp",
+    "zh": "11,776 张训练图像 · mAP 提升 4.22 个百分点"
+  },
+  "꿈결, Dream Lotto": {
+    "ko": "꿈결, Dream Lotto",
+    "en": "Dream Lotto",
+    "zh": "梦境 · Dream Lotto"
+  },
+  "꿈을 이야기하면 AI가 해몽하고, 여섯 개의 로또 번호를 추천하는 웹서비스.": {
+    "ko": "꿈을 이야기하면 AI가 해몽하고, 여섯 개의 로또 번호를 추천하는 웹서비스.",
+    "en": "A web service that interprets dreams with AI and suggests six lottery numbers.",
+    "zh": "输入梦境，由 AI 解梦并推荐六个彩票号码的网站。"
+  },
+  "Gemini API · 동행복권 API": {
+    "ko": "Gemini API · 동행복권 API",
+    "en": "Gemini API · Donghaeng Lottery API",
+    "zh": "Gemini API · 韩国同行彩票 API"
+  },
+  "오늘의 생각을 키워드로 기록하고, 나만의 뇌구조 그림으로 남깁니다.": {
+    "ko": "오늘의 생각을 키워드로 기록하고, 나만의 뇌구조 그림으로 남깁니다.",
+    "en": "Capture your thoughts as keywords and save a personal brain map.",
+    "zh": "用关键词记录当天的想法，并保存为专属脑图。"
+  },
+  "키워드 일기 · 시각화 · 저장": {
+    "ko": "키워드 일기 · 시각화 · 저장",
+    "en": "Keyword journal · Visualization · Export",
+    "zh": "关键词日记 · 可视化 · 保存"
+  },
+  "AI로 만드는 작은 이야기": {
+    "ko": "AI로 만드는 작은 이야기",
+    "en": "Little stories made with AI",
+    "zh": "用 AI 创作的小故事"
+  },
+  "영상 분석부터 이미지와 영상 생성까지. 유튜브 쇼츠 채널 @nyangstudio-7.": {
+    "ko": "영상 분석부터 이미지와 영상 생성까지. 유튜브 쇼츠 채널 @nyangstudio-7.",
+    "en": "From video analysis to image and video generation. YouTube Shorts: @nyangstudio-7.",
+    "zh": "从视频分析到图像与视频生成。YouTube Shorts 频道：@nyangstudio-7。"
+  },
+  "업로드 10편 · 단일 영상 최고 약 6,800회": {
+    "ko": "업로드 10편 · 단일 영상 최고 약 6,800회",
+    "en": "10 uploads · Top video: around 6,800 views",
+    "zh": "已上传 10 条视频 · 单条最高约 6,800 次观看"
+  },
+  "흩어진 생각을 한 장씩. 제텔카스텐에서 영감을 받은 카드형 메모 앱.": {
+    "ko": "흩어진 생각을 한 장씩. 제텔카스텐에서 영감을 받은 카드형 메모 앱.",
+    "en": "Organize scattered thoughts, one card at a time. A Zettelkasten-inspired note app.",
+    "zh": "用一张张卡片整理零散的想法。灵感源于卡片笔记法的备忘录应用。"
+  },
+  "카드형 메모 · 폴더 · 검색 · 즐겨찾기": {
+    "ko": "카드형 메모 · 폴더 · 검색 · 즐겨찾기",
+    "en": "Card notes · Folders · Search · Favorites",
+    "zh": "卡片笔记 · 文件夹 · 搜索 · 收藏"
+  },
+  "01 / RESEARCH · COMPUTER VISION": {
+    "ko": "01 / RESEARCH · COMPUTER VISION",
+    "en": "01 / RESEARCH · COMPUTER VISION",
+    "zh": "01 / 研究 · 计算机视觉"
+  },
+  "02 / WEB · AI SERVICE": {
+    "ko": "02 / WEB · AI SERVICE",
+    "en": "02 / WEB · AI SERVICE",
+    "zh": "02 / 网站 · AI 服务"
+  },
+  "03 / WEB · PERSONAL TOOL": {
+    "ko": "03 / WEB · PERSONAL TOOL",
+    "en": "03 / WEB · PERSONAL TOOL",
+    "zh": "03 / 网站 · 个人工具"
+  },
+  "04 / CONTENT · GENERATIVE AI": {
+    "ko": "04 / CONTENT · GENERATIVE AI",
+    "en": "04 / CONTENT · GENERATIVE AI",
+    "zh": "04 / 内容 · 生成式 AI"
+  },
+  "05 / APP · PRODUCTIVITY": {
+    "ko": "05 / APP · PRODUCTIVITY",
+    "en": "05 / APP · PRODUCTIVITY",
+    "zh": "05 / 应用 · 效率工具"
+  },
+  "02 / A LITTLE ABOUT ME": {
+    "ko": "02 / 나의 소개",
+    "en": "02 / A LITTLE ABOUT ME",
+    "zh": "02 / 关于我"
+  },
+  "호기심에서 시작해,": {
+    "ko": "호기심에서 시작해,",
+    "en": "Driven by curiosity,",
+    "zh": "始于好奇，"
+  },
+  "끝까지 만들어내는 사람.": {
+    "ko": "끝까지 만들어내는 사람.",
+    "en": "committed to making it real.",
+    "zh": "坚持将想法实现。"
+  },
+  "컴퓨터 비전 연구를 바탕으로 생성형 AI를 활용한 다양한 프로젝트를 만들고 있습니다. 문제를 발견하고, 필요한 도구를 익히고, 실제로 사용할 수 있는 결과물로 완성하는 과정에 관심이 있습니다.": {
+    "ko": "컴퓨터 비전 연구를 바탕으로 생성형 AI를 활용한 다양한 프로젝트를 만들고 있습니다. 문제를 발견하고, 필요한 도구를 익히고, 실제로 사용할 수 있는 결과물로 완성하는 과정에 관심이 있습니다.",
+    "en": "With a background in computer vision research, I build projects using generative AI. I enjoy finding problems, learning the tools they call for, and turning ideas into usable results.",
+    "zh": "我以计算机视觉研究为基础，运用生成式 AI 开展多种项目。我热衷于发现问题、学习所需工具，并将想法转化为真正可用的成果。"
+  },
+  "유혜연": {
+    "ko": "유혜연",
+    "en": "Yu Huiyan",
+    "zh": "YU HUIYAN"
+  },
+  "AI Research · Web & App Development": {
+    "ko": "AI 연구 · 웹·앱 개발",
+    "en": "AI Research · Web & App Development",
+    "zh": "AI 研究 · 网站与应用开发"
+  },
+  "한국어 TOPIK 6급 · 중국어 원어민": {
+    "ko": "한국어 TOPIK 6급 · 중국어 원어민",
+    "en": "Korean: TOPIK Level 6 · Native Chinese",
+    "zh": "韩语 TOPIK 6 级 · 中文母语"
+  },
+  "EDUCATION": {
+    "ko": "학력",
+    "en": "EDUCATION",
+    "zh": "教育经历"
+  },
+  "경북대학교": {
+    "ko": "경북대학교",
+    "en": "Kyungpook National University",
+    "zh": "庆北大学"
+  },
+  "컴퓨터학부 석사": {
+    "ko": "컴퓨터학부 석사",
+    "en": "Master’s in Computer Science",
+    "zh": "计算机学部硕士"
+  },
+  "Yanbian University": {
+    "ko": "Yanbian University",
+    "en": "Yanbian University",
+    "zh": "延边大学"
+  },
+  "Digital Media Technology 학사": {
+    "ko": "Digital Media Technology 학사",
+    "en": "Bachelor’s in Digital Media Technology",
+    "zh": "数字媒体技术学士"
+  },
+  "TOOLS I WORK WITH": {
+    "ko": "사용 도구",
+    "en": "TOOLS I WORK WITH",
+    "zh": "常用工具"
+  },
+  "03 / RESEARCH NOTES": {
+    "ko": "03 / 연구 기록",
+    "en": "03 / RESEARCH NOTES",
+    "zh": "03 / 研究记录"
+  },
+  "탐구의 기록": {
+    "ko": "탐구의 기록",
+    "en": "Research & publications",
+    "zh": "研究与论文"
+  },
+  "Computer Vision & AI": {
+    "ko": "컴퓨터 비전 · AI",
+    "en": "Computer Vision & AI",
+    "zh": "计算机视觉与 AI"
+  },
+  "Fallen Person Benchmark for Object Detection in Virtual Game Environments": {
+    "ko": "Fallen Person Benchmark for Object Detection in Virtual Game Environments",
+    "en": "Fallen Person Benchmark for Object Detection in Virtual Game Environments",
+    "zh": "虚拟游戏环境中用于目标检测的倒地人物基准"
+  },
+  "Journal of Computing Science and Engineering (SCOPUS) · 주저자": {
+    "ko": "Journal of Computing Science and Engineering (SCOPUS) · 주저자",
+    "en": "Journal of Computing Science and Engineering (SCOPUS) · Lead author",
+    "zh": "Journal of Computing Science and Engineering（SCOPUS）· 第一作者"
+  },
+  "가상환경에서 쓰러진 사람 탐지를 위한 데이터셋 분석 및 성능 비교 평가": {
+    "ko": "가상환경에서 쓰러진 사람 탐지를 위한 데이터셋 분석 및 성능 비교 평가",
+    "en": "Dataset Analysis and Comparative Evaluation for Fallen Person Detection in Virtual Environments",
+    "zh": "虚拟环境中倒地人物检测的数据集分析与性能对比评估"
+  },
+  "2025 방미공 하계 학술대회 · 주저자 · 구두 발표": {
+    "ko": "2025 방미공 하계 학술대회 · 주저자 · 구두 발표",
+    "en": "2025 Summer Conference on Broadcasting and Media Engineering · Lead author · Oral presentation",
+    "zh": "2025 广播与媒体工程夏季学术会议 · 第一作者 · 口头报告"
+  },
+  "A Study on Lightweight 3D Scene Graph Generation Models using Knowledge Distillation": {
+    "ko": "A Study on Lightweight 3D Scene Graph Generation Models using Knowledge Distillation",
+    "en": "A Study on Lightweight 3D Scene Graph Generation Models using Knowledge Distillation",
+    "zh": "基于知识蒸馏的轻量级三维场景图生成模型研究"
+  },
+  "15th International Conference on 3D Systems and Applications · 공저자": {
+    "ko": "15th International Conference on 3D Systems and Applications · 공저자",
+    "en": "15th International Conference on 3D Systems and Applications · Co-author",
+    "zh": "第十五届三维系统与应用国际会议 · 共同作者"
+  },
+  "↗ 3DSA Best Paper Award": {
+    "ko": "↗ 3DSA 최우수 논문상",
+    "en": "↗ 3DSA Best Paper Award",
+    "zh": "↗ 3DSA 最佳论文奖"
+  },
+  "MPEG SD 데이터 포맷과 학계 데이터 세트의 상호작용 가능성 탐구": {
+    "ko": "MPEG SD 데이터 포맷과 학계 데이터 세트의 상호작용 가능성 탐구",
+    "en": "Exploring Interoperability between the MPEG SD Data Format and Academic Datasets",
+    "zh": "探索 MPEG SD 数据格式与学术数据集的互操作性"
+  },
+  "2024 방미공 하계 학술대회 · 공저자": {
+    "ko": "2024 방미공 하계 학술대회 · 공저자",
+    "en": "2024 Summer Conference on Broadcasting and Media Engineering · Co-author",
+    "zh": "2024 广播与媒体工程夏季学术会议 · 共同作者"
+  },
+  "Journal": {
+    "ko": "학술지",
+    "en": "Journal",
+    "zh": "期刊"
+  },
+  "Conference": {
+    "ko": "학술대회",
+    "en": "Conference",
+    "zh": "学术会议"
+  },
+  "04 / SAY HELLO": {
+    "ko": "04 / 연락하기",
+    "en": "04 / SAY HELLO",
+    "zh": "04 / 联系我"
+  },
+  "새로운 가능성을": {
+    "ko": "새로운 가능성을",
+    "en": "Let’s explore",
+    "zh": "一起探索"
+  },
+  "함께 이야기해요": {
+    "ko": "함께 이야기해요",
+    "en": "new possibilities",
+    "zh": "新的可能"
+  },
+  "연구, 프로젝트, 협업에 관한 이야기를 기다립니다.": {
+    "ko": "연구, 프로젝트, 협업에 관한 이야기를 기다립니다.",
+    "en": "Get in touch about research, projects, or collaboration.",
+    "zh": "欢迎交流研究、项目与合作。"
+  },
+  "BACK TO TOP ↑": {
+    "ko": "맨 위로 ↑",
+    "en": "BACK TO TOP ↑",
+    "zh": "返回顶部 ↑"
+  },
+  "PROJECT DETAIL": {
+    "ko": "프로젝트 상세",
+    "en": "PROJECT DETAIL",
+    "zh": "项目详情"
+  },
+  "프로젝트 방문하기 ↗": {
+    "ko": "프로젝트 방문하기 ↗",
+    "en": "Visit project ↗",
+    "zh": "访问项目 ↗"
+  },
+  "YOLO · Python · 데이터 분석": {
+    "ko": "YOLO · Python · 데이터 분석",
+    "en": "YOLO · Python · Data analysis",
+    "zh": "YOLO · Python · 数据分析"
+  },
+  "쓰러진 사람을 놓치거나 다른 객체로 인식하는 문제를 해결하기 위해 학습 데이터를 추가하고 모델을 재학습·비교했습니다. 객체 탐지 모델로 1차 라벨링을 수행하고, Python으로 데이터 정리·변환·성능 평가를 자동화했습니다. 최종 검수는 직접 수행했습니다. YOLOv10n mAP@0.5는 51.85%에서 56.07%로 개선되었습니다.": {
+    "ko": "쓰러진 사람을 놓치거나 다른 객체로 인식하는 문제를 해결하기 위해 학습 데이터를 추가하고 모델을 재학습·비교했습니다. 객체 탐지 모델로 1차 라벨링을 수행하고, Python으로 데이터 정리·변환·성능 평가를 자동화했습니다. 최종 검수는 직접 수행했습니다. YOLOv10n mAP@0.5는 51.85%에서 56.07%로 개선되었습니다.",
+    "en": "We expanded the training data and retrained and compared YOLO models to address missed and misclassified fallen people. An object detector provided initial image labels, while Python automated data preparation, conversion, and evaluation. I reviewed the results manually. YOLOv10n mAP@0.5 improved from 51.85% to 56.07%.",
+    "zh": "通过补充训练数据并对 YOLO 模型进行再训练与对比，改善倒地人物漏检和误识别的问题。使用目标检测模型完成初步标注，并用 Python 自动化数据整理、转换与性能评估，最后由我人工核查。YOLOv10n 的 mAP@0.5 从 51.85% 提升至 56.07%。"
+  },
+  "Gemini AI 해몽과 로또 번호 추천을 하나의 경험으로 연결했습니다. Google Analytics와 Microsoft Clarity로 사용자 데이터를 분석하고, Google·Naver 검색 최적화 및 Google AdSense를 적용했습니다. 번호 추천은 재미를 위한 기능입니다.": {
+    "ko": "Gemini AI 해몽과 로또 번호 추천을 하나의 경험으로 연결했습니다. Google Analytics와 Microsoft Clarity로 사용자 데이터를 분석하고, Google·Naver 검색 최적화 및 Google AdSense를 적용했습니다. 번호 추천은 재미를 위한 기능입니다.",
+    "en": "I combined Gemini-powered dream interpretation with lottery number suggestions. Google Analytics and Microsoft Clarity support user analysis, alongside Google and Naver search optimization and Google AdSense. Number suggestions are for entertainment.",
+    "zh": "将 Gemini AI 解梦与彩票号码推荐整合为统一体验。利用 Google Analytics 和 Microsoft Clarity 分析用户行为，并应用 Google、Naver 搜索优化与 Google AdSense。号码推荐仅供娱乐。"
+  },
+  "긴 글 대신 오늘의 생각을 키워드로 기록하는 일기입니다. 키워드별 비중을 뇌 그림으로 표현하고 저장할 수 있도록 구현했습니다. 아이디어에서 실제 이용 가능한 웹서비스까지 개발·배포했습니다.": {
+    "ko": "긴 글 대신 오늘의 생각을 키워드로 기록하는 일기입니다. 키워드별 비중을 뇌 그림으로 표현하고 저장할 수 있도록 구현했습니다. 아이디어에서 실제 이용 가능한 웹서비스까지 개발·배포했습니다.",
+    "en": "A journal that captures daily thoughts as keywords instead of long entries. The relative weight of each keyword is visualized in a brain map that users can save. I developed and deployed the idea as a usable web service.",
+    "zh": "用关键词而非长篇文字记录当天的想法，将关键词的比重呈现在脑图中并支持保存。我将这一创意开发并部署为可实际使用的网站。"
+  },
+  "Gemini로 참고 영상을 분석해 생성 프롬프트를 작성하고, ChatGPT로 대표 이미지를 제작했습니다. Deevid에서 이미지와 프롬프트를 활용해 영상을 생성하며 쇼츠 채널을 운영했습니다. 수치는 제공된 포트폴리오 기준입니다.": {
+    "ko": "Gemini로 참고 영상을 분석해 생성 프롬프트를 작성하고, ChatGPT로 대표 이미지를 제작했습니다. Deevid에서 이미지와 프롬프트를 활용해 영상을 생성하며 쇼츠 채널을 운영했습니다. 수치는 제공된 포트폴리오 기준입니다.",
+    "en": "I used Gemini to analyze reference videos and write generation prompts, ChatGPT to create key images, and Deevid to generate videos from those images and prompts. I operated a YouTube Shorts channel through this workflow. Metrics reflect the supplied portfolio.",
+    "zh": "利用 Gemini 分析参考视频并编写生成提示词，用 ChatGPT 制作关键图像，再通过 Deevid 根据图像和提示词生成视频，以此运营 YouTube Shorts 频道。数据以提供的作品集为准。"
+  },
+  "카드형 메모 작성·수정, 폴더별 분류 및 색상 설정, 키워드 검색, 즐겨찾기를 구현했습니다. 기능과 UI 기획부터 AI 코딩, GitHub 관리, Expo Go 모바일 테스트, 원스토어 업로드까지 진행했습니다. Google Play와 App Store 출시는 향후 계획입니다.": {
+    "ko": "카드형 메모 작성·수정, 폴더별 분류 및 색상 설정, 키워드 검색, 즐겨찾기를 구현했습니다. 기능과 UI 기획부터 AI 코딩, GitHub 관리, Expo Go 모바일 테스트, 원스토어 업로드까지 진행했습니다. Google Play와 App Store 출시는 향후 계획입니다.",
+    "en": "I implemented card-based note creation and editing, folders with color settings, keyword search, and favorites. The workflow covered feature and UI planning, AI-assisted coding, GitHub management, Expo Go mobile testing, and submission to ONE store. Google Play and App Store releases are planned.",
+    "zh": "实现卡片笔记的创建与编辑、文件夹分类与颜色设置、关键词搜索及收藏。完成了功能与界面规划、AI 辅助编程、GitHub 管理、Expo Go 手机测试，以及向 ONE store 提交应用。后续计划发布至 Google Play 和 App Store。"
+  },
+  "메인 메뉴": {
+    "ko": "메인 메뉴",
+    "en": "Main navigation",
+    "zh": "主导航"
+  },
+  "언어 선택": {
+    "ko": "언어 선택",
+    "en": "Select language",
+    "zh": "选择语言"
+  },
+  "프로젝트 분류": {
+    "ko": "프로젝트 분류",
+    "en": "Project categories",
+    "zh": "项目分类"
+  },
+  "닫기": {
+    "ko": "닫기",
+    "en": "Close",
+    "zh": "关闭"
+  },
+  "유혜연 프로필 사진": {
+    "ko": "유혜연 프로필 사진",
+    "en": "Portrait of Yu Huiyan",
+    "zh": "YU HUIYAN 的照片"
+  },
+  "유혜연 — 아이디어를 현실로": {
+    "ko": "유혜연 — 아이디어를 현실로",
+    "en": "Yu Huiyan — Bringing ideas to life",
+    "zh": "YU HUIYAN — 将想法变为现实"
+  },
+  "유혜연의 개인 포트폴리오. AI 연구부터 콘텐츠, 웹서비스, 모바일 앱까지 아이디어를 구현합니다.": {
+    "ko": "유혜연의 개인 포트폴리오. AI 연구부터 콘텐츠, 웹서비스, 모바일 앱까지 아이디어를 구현합니다.",
+    "en": "Yu Huiyan’s portfolio: turning ideas into AI research, content, web services, and mobile apps.",
+    "zh": "YU HUIYAN 的个人作品集：从 AI 研究到内容、网站与移动应用，将想法变为现实。"
+  },
+  "컴퓨터 비전을 연구하고,": {
+    "ko": "컴퓨터 비전을 연구하고,",
+    "en": "Researching computer vision,",
+    "zh": "研究计算机视觉，"
+  },
+  "AI로 아이디어를 구현합니다.": {
+    "ko": "AI로 아이디어를 구현합니다.",
+    "en": "bringing ideas to life with AI.",
+    "zh": "用 AI 实现创意。"
+  },
+  "이메일 보내기": {
+    "ko": "이메일 보내기",
+    "en": "Get in touch",
+    "zh": "发送邮件"
+  },
+  "여섯 가지 프로젝트, 다양한 가능성": {
+    "ko": "여섯 가지 프로젝트, 다양한 가능성",
+    "en": "Six projects. Different possibilities.",
+    "zh": "六个项目，多种可能。"
+  },
+  "연구부터 콘텐츠까지": {
+    "ko": "연구부터 콘텐츠까지",
+    "en": "From research to creation",
+    "zh": "从研究到创作"
+  },
+  "자세히 보기": {
+    "ko": "자세히 보기",
+    "en": "View details",
+    "zh": "查看详情"
+  },
+  "프로젝트 방문": {
+    "ko": "프로젝트 방문",
+    "en": "Visit project",
+    "zh": "访问项目"
+  },
+  "게임 채널 방문": {
+    "ko": "게임 채널 방문",
+    "en": "Visit gaming channel",
+    "zh": "访问游戏频道"
+  },
+  "가상환경 객체 탐지 연구": {
+    "ko": "가상환경 객체 탐지 연구",
+    "en": "Object detection in virtual environments",
+    "zh": "虚拟环境目标检测研究"
+  },
+  "Bilibili 게임 영상 채널": {
+    "ko": "Bilibili 게임 영상 채널",
+    "en": "Bilibili gaming channel",
+    "zh": "Bilibili 游戏视频频道"
+  },
+  "게임 플레이 영상 중심의 콘텐츠": {
+    "ko": "게임 플레이 영상 중심의 콘텐츠",
+    "en": "Content focused on gameplay videos",
+    "zh": "以游戏实况视频为主的内容"
+  },
+  "Bilibili에서 게임 플레이 영상을 중심으로 콘텐츠를 제작하고 업로드하고 있습니다.": {
+    "ko": "Bilibili에서 게임 플레이 영상을 중심으로 콘텐츠를 제작하고 업로드하고 있습니다.",
+    "en": "I create and upload content on Bilibili, primarily focused on gameplay videos.",
+    "zh": "我在 Bilibili 创作并上传视频，主要分享游戏实况内容。"
+  },
+  "PLAY · RECORD · SHARE": {
+    "ko": "PLAY · RECORD · SHARE",
+    "en": "PLAY · RECORD · SHARE",
+    "zh": "游玩 · 记录 · 分享"
+  },
+  "게임의 순간을 기록합니다.": {
+    "ko": "게임의 순간을 기록합니다.",
+    "en": "Capturing moments in games.",
+    "zh": "记录游戏中的精彩瞬间。"
+  },
+  "Contact": {
+    "ko": "연락",
+    "en": "Contact",
+    "zh": "联系"
+  },
+  "BACK TO TOP": {
+    "ko": "맨 위로",
+    "en": "BACK TO TOP",
+    "zh": "返回顶部"
+  }
+}
