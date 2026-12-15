@@ -48,7 +48,7 @@
     const project = projects[currentProject];
     const title = escapeHTML(translate(project.title));
     const link = project.url
-      ? `<a class="primary" href="${escapeHTML(project.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(translate('프로젝트 방문'))}</a>`
+      ? `<a class="primary" href="${escapeHTML(project.url)}" target="_blank" rel="noopener noreferrer">${escapeHTML(translate('사이트 방문하기'))}</a>`
       : '';
     dialogContent.innerHTML = `
       <div class="eyebrow">${escapeHTML(translate('PROJECT DETAIL'))} / ${escapeHTML(translate(project.tags))}</div>

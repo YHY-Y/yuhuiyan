@@ -31,9 +31,9 @@ function renderProject(project, index) {
   if (project.url && !/^https:\/\//.test(project.url)) {
     throw new Error('프로젝트 URL은 https://로 시작해야 합니다.');
   }
-  const visitLabel = project.id === 'bilibili' ? '게임 채널 방문' : '프로젝트 방문';
+  const visitLabel = '사이트 방문하기';
   const link = project.url
-    ? `<a class="text-link" href="${escapeHTML(project.url)}" target="_blank" rel="noopener noreferrer">${visitLabel}</a>`
+    ? `<a class="visit-link" href="${escapeHTML(project.url)}" target="_blank" rel="noopener noreferrer">${visitLabel}</a>`
     : '';
   return `
   <!-- ${escapeHTML(project.id)}: data/projects.json의 ${index + 1}번째 프로젝트 -->
@@ -45,7 +45,7 @@ function renderProject(project, index) {
       </div>
       <h3>${escapeHTML(project.title)}</h3>
       <p class="case-description">${escapeHTML(project.description)}</p>
-      <div class="case-tags"><span>${escapeHTML(project.tags)}</span></div>
+      <div class="case-tags">${project.tags.split('·').map((tag) => `<span>${escapeHTML(tag.trim())}</span>`).join('')}</div>
       <div class="case-bottom">
         <div class="metric">${escapeHTML(project.metric)}</div>
         <div class="case-actions">

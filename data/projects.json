@@ -10,7 +10,7 @@
     "tags": "YOLO · Python · 데이터 분석",
     "metric": "11,776장 학습 데이터 · mAP +4.22%p",
     "detail": "쓰러진 사람을 놓치거나 다른 객체로 인식하는 문제를 해결하기 위해 학습 데이터를 추가하고 모델을 재학습·비교했습니다. 객체 탐지 모델로 1차 라벨링을 수행하고, Python으로 데이터 정리·변환·성능 평가를 자동화했습니다. 최종 검수는 직접 수행했습니다. YOLOv10n mAP@0.5는 51.85%에서 56.07%로 개선되었습니다.",
-    "url": null
+    "url": "https://kaggle.com/datasets/f2dcf9ae68cc3ef4c1b994e33b825aa4eb83a2f68b155b2f3e412faba53748bd"
   },
   {
     "id": "dream-lotto",
@@ -36,7 +36,7 @@
     "tags": "Codex · VS Code · Expo Go",
     "metric": "카드형 메모 · 폴더 · 검색 · 즐겨찾기",
     "detail": "카드형 메모 작성·수정, 폴더별 분류 및 색상 설정, 키워드 검색, 즐겨찾기를 구현했습니다. 기능과 UI 기획부터 AI 코딩, GitHub 관리, Expo Go 모바일 테스트, 원스토어 업로드까지 진행했습니다. Google Play와 App Store 출시는 향후 계획입니다.",
-    "url": null
+    "url": "https://m.onestore.co.kr/v2/ko-kr/app/0001010772"
   },
   {
     "id": "brain-structure",
