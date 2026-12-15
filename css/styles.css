@@ -297,11 +297,11 @@ html[lang='zh-CN'] .case-copy > h3 { letter-spacing: -1px; }
   border-radius: 30px;
   background: var(--cream);
 }
-.character-stage { background: var(--cream); align-self: stretch; position: relative; isolation: isolate; min-width: 0; overflow: hidden; border-radius: 20px 0 0 20px; }
+.character-stage { background: var(--cream); align-self: stretch; position: relative; isolation: isolate; container-type: inline-size; min-width: 0; overflow: hidden; border-radius: 20px 0 0 20px; }
 .character-signature { position: relative; z-index: 3; padding: 26px 30px; color: var(--ink); font-size: 17px; font-weight: 700; letter-spacing: 1px; }
 .character-signature span { display: block; margin-top: 9px; font-size: 11px; font-weight: 400; letter-spacing: 1.5px; }
-.hero-name-art { position: absolute; z-index: 0; top: 23%; left: 3%; width: 52%; color: #fffef8; font-size: clamp(48px, 7.1vw, 110px); font-weight: 800; line-height: 1; letter-spacing: -.07em; }
-.character-image { position: absolute; z-index: 1; right: -7%; bottom: 0; width: 88%; height: 96%; object-fit: contain; object-position: right bottom; mix-blend-mode: multiply; }
+.hero-name-art { position: absolute; z-index: 0; top: 17%; left: 2%; width: 96%; color: #fffef8; font-size: 27cqw; transform: scaleY(1.65); transform-origin: left top; font-weight: 800; line-height: 1; letter-spacing: -.07em; }
+.character-image { position: absolute; z-index: 1; right: -7%; bottom: 0; width: 88%; height: 96%; object-fit: contain; object-position: right bottom; mix-blend-mode: darken; }
 .character-caption { position: absolute; z-index: 2; bottom: 30px; left: 30px; max-width: 85%; }
 .character-caption > p { width: fit-content; margin: 0; padding: 8px 12px; border-radius: 8px; background: #f4ebbedb; color: var(--ink); font-size: 12px; letter-spacing: .5px; }
 .character-caption .profile-actions { flex-wrap: wrap; gap: 18px; margin: 16px 0 0; }
@@ -324,7 +324,7 @@ html[lang] .character-hero .hero-bio h1 { margin: 32px 0 23px; font-size: clamp(
   .character-hero { grid-template-columns: minmax(0, 1fr) 310px; height: 700px; }
   .hero-bio { padding: 28px; }
   .character-signature { padding: 24px; }
-  .hero-name-art { top: 23%; font-size: 5.8vw; }
+  .hero-name-art { top: 19%; font-size: 27cqw; }
   .character-image { right: -15%; width: 110%; }
   .character-caption { left: 20px; bottom: 24px; }
 }
@@ -333,7 +333,7 @@ html[lang] .character-hero .hero-bio h1 { margin: 32px 0 23px; font-size: clamp(
   .character-stage { height: 510px; border-radius: 18px 18px 0 0; }
   .character-signature { padding: 20px 17px; font-size: 16px; }
   .character-signature span { font-size: 10px; }
-  .hero-name-art { top: 84px; left: 3%; width: 94%; font-size: 19vw; }
+  .hero-name-art { top: 84px; left: 2%; width: 96%; font-size: 27cqw; transform: scaleY(1.35); }
   .character-image { right: -9%; width: 103%; height: 76%; }
   .character-caption { right: 15px; bottom: 18px; left: 15px; max-width: none; }
   .character-caption > p { font-size: 10px; }
