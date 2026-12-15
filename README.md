@@ -31,12 +31,12 @@ images/
 ├── profile/
 │   └── profile.webp
 ├── projects/
-│   ├── research.webp         # 가상환경 객체 탐지 연구
-│   ├── dream-lotto.webp      # 꿈결
-│   ├── cardbox.webp          # 카드형 메모 앱
-│   ├── brain-structure.webp  # 뇌구조 일기
-│   ├── ai-shorts.webp        # AI 쇼츠
-│   └── bilibili.svg          # 게임 채널, 본인 스크린샷으로 교체 가능
+│   ├── research.png         # 가상환경 객체 탐지 연구
+│   ├── dream-lotto.png      # 꿈결
+│   ├── cardbox.png          # 카드형 메모 앱
+│   ├── brain-structure.png  # 뇌구조 일기
+│   ├── ai-shorts.png        # AI 쇼츠
+│   └── bilibili.png          # 게임 채널
 └── favicon.svg
 ```
 
@@ -49,7 +49,7 @@ images/
 | **모든 프로젝트 대표 이미지** | **1600 × 1000px** | **8:5** | WebP 또는 JPG, 가능하면 300KB 이하 |
 | 프로필 사진 | 800 × 1000px | 4:5 | WebP 또는 JPG, 가능하면 200KB 이하 |
 
-프로젝트 이미지의 바깥 캔버스를 1600×1000으로 통일합니다. 세로형 앱 화면은 가운데 배치하고 양옆에 여백을 넣으세요. 글자나 화면을 잘라서 억지로 비율을 맞추지 않아도 됩니다. 현재 대표 이미지도 원본을 자르지 않고 여백을 넣어 통일했습니다. SVG인 Bilibili 표지도 같은 1600×1000 규격입니다.
+프로젝트 이미지의 바깥 캔버스를 1600×1000으로 통일합니다. 세로형 앱 화면은 가운데 배치하고 양옆에 여백을 넣으세요. 글자나 화면을 잘라서 억지로 비율을 맞추지 않아도 됩니다. 현재 대표 이미지도 원본을 자르지 않고 여백을 넣어 통일했습니다. 프로젝트 이미지 경로는 현재 업로드한 PNG 파일로 연결되어 있습니다.
 
 예: Bilibili 이미지를 JPG로 바꾸려면 `images/projects/bilibili.jpg`를 추가하고 `data/projects.json`에서 Bilibili의 `image`를 `images/projects/bilibili.jpg`로 변경합니다.
 
@@ -64,7 +64,7 @@ images/
   "category": "AI 연구",
   "filter": "research",
   "theme": "olive",
-  "image": "images/projects/research.webp",
+  "image": "images/projects/research.png",
   "description": "카드에 보이는 짧은 소개",
   "tags": "YOLO · Python · 데이터 분석",
   "metric": "주요 성과",
