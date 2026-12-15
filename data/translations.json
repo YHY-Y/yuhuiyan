@@ -583,5 +583,15 @@
     "ko": "소개 키워드",
     "en": "Profile keywords",
     "zh": "个人介绍关键词"
+  },
+  "경북대학교 (한국)": {
+    "ko": "경북대학교 (한국)",
+    "en": "Kyungpook National University (South Korea)",
+    "zh": "庆北大学（韩国）"
+  },
+  "Yanbian University (중국)": {
+    "ko": "Yanbian University (중국)",
+    "en": "Yanbian University (China)",
+    "zh": "延边大学（中国）"
   }
 }
