@@ -523,5 +523,25 @@
     "ko": "데이터 분석",
     "en": "Data analysis",
     "zh": "数据分析"
+  },
+  "나를 소개합니다": {
+    "ko": "나를 소개합니다",
+    "en": "A LITTLE ABOUT ME",
+    "zh": "关于我"
+  },
+  "안녕하세요,": {
+    "ko": "안녕하세요,",
+    "en": "Hello,",
+    "zh": "你好，"
+  },
+  "유혜연입니다.": {
+    "ko": "유혜연입니다.",
+    "en": "I’m Yu Huiyan.",
+    "zh": "我是 YU HUIYAN。"
+  },
+  "유혜연 2D 캐릭터": {
+    "ko": "유혜연 2D 캐릭터",
+    "en": "2D character portrait of Yu Huiyan",
+    "zh": "YU HUIYAN 的二维角色形象"
   }
 }

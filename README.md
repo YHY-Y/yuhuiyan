@@ -6,7 +6,7 @@
 
 | 바꾸고 싶은 내용 | 수정할 파일 |
 | --- | --- |
-| 첫 화면 프로필 사진 | `images/profile/profile.webp` |
+| 첫 화면 프로필 사진 | `images/profile/Profile_2D.jpg` |
 | 프로필 사진 파일명·경로 | `data/profile.json`의 `image` |
 | 각 프로젝트 대표 사진 | `images/projects/`의 해당 파일 |
 | 프로젝트 제목·설명·사진 경로·링크·순서 | `data/projects.json` |
@@ -29,7 +29,7 @@
 ```text
 images/
 ├── profile/
-│   └── profile.webp
+│   └── Profile_2D.jpg
 ├── projects/
 │   ├── research.png         # 가상환경 객체 탐지 연구
 │   ├── dream-lotto.png      # 꿈결
@@ -40,7 +40,7 @@ images/
 └── favicon.svg
 ```
 
-프로필은 현재 저장소에 있던 사진입니다. 대화에서 보낸 새 사진 원본은 작업 환경에 전달되지 않아 교체하지 않았습니다. 원하는 사진을 `images/profile/`에 올리면 됩니다.
+첫 화면은 `Profile_2D.jpg` 캐릭터를 사용합니다. 원하는 사진을 `images/profile/`에 올리고 `data/profile.json`의 `image` 경로를 변경하면 됩니다.
 
 ## 이미지 규격
 
