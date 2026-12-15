@@ -543,5 +543,45 @@
     "ko": "유혜연 2D 캐릭터",
     "en": "2D character portrait of Yu Huiyan",
     "zh": "YU HUIYAN 的二维角色形象"
+  },
+  "창의성을 현실로.": {
+    "ko": "창의성을 현실로.",
+    "en": "Bringing creativity to life.",
+    "zh": "让创意成为现实。"
+  },
+  "창의적인 아이디어에 기술과 실행력을 더해 실제 결과물로 구현합니다.": {
+    "ko": "창의적인 아이디어에 기술과 실행력을 더해 실제 결과물로 구현합니다.",
+    "en": "I turn creative ideas into tangible results through technology and execution.",
+    "zh": "我将创意与技术和执行力相结合，转化为实际成果。"
+  },
+  "#디지털미디어 학사": {
+    "ko": "#디지털미디어 학사",
+    "en": "#Bachelor’s in Digital Media",
+    "zh": "#数字媒体学士"
+  },
+  "#컴퓨터과학 석사": {
+    "ko": "#컴퓨터과학 석사",
+    "en": "#Master’s in Computer Science",
+    "zh": "#计算机科学硕士"
+  },
+  "#AI 활용": {
+    "ko": "#AI 활용",
+    "en": "#Applied AI",
+    "zh": "#AI 应用"
+  },
+  "#한국어 TOPIK 6급": {
+    "ko": "#한국어 TOPIK 6급",
+    "en": "#Korean TOPIK Level 6",
+    "zh": "#韩语 TOPIK 6级"
+  },
+  "#중국어": {
+    "ko": "#중국어",
+    "en": "#Chinese",
+    "zh": "#中文"
+  },
+  "소개 키워드": {
+    "ko": "소개 키워드",
+    "en": "Profile keywords",
+    "zh": "个人介绍关键词"
   }
 }
